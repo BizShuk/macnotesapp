@@ -4,7 +4,7 @@
 
 ## 筆記管理 (Notes Management)
 
-- [ ] [P1] [feature] 只能存取`頂層資料夾`內的筆記（上游 issue #4）。巢狀資料夾支援是最常被使用者碰到的限制。
+- [P1] [feature] 只能存取`頂層資料夾`內的筆記（上游 issue #4）。巢狀資料夾支援是最常被使用者碰到的限制。
 
 ## Architecture
 
